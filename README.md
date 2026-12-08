@@ -19,4 +19,4 @@
 7. **Minimum Spanning Tree:** Perancangan jalur distribusi utama antarcabang dengan total jarak minimum.
 
 ## Video Presentasi & Demonstrasi
-* **Link YouTube:** *(Akan diperbarui setelah video demo selesai diunggah)*
+* **Link YouTube:** *https://youtu.be/YpdLCBVzU88?si=R8zO9tfdfO8VWApE*
