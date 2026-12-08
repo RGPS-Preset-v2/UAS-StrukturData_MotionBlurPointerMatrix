@@ -1,3 +1,5 @@
+![Uploading Gemini_Generated_Image_nl9n14nl9n14nl9n.jpg…]()
+
 # UAS Praktikum Struktur Data - FastTrack Logistics
 
 ## Identitas Kelompok
