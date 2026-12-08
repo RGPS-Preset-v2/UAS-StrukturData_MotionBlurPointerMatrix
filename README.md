@@ -1,4 +1,5 @@
-![Uploading Gemini_Generated_Image_nl9n14nl9n14nl9n.jpg…]()
+<img width="2688" height="1512" alt="Gemini_Generated_Image_nl9n14nl9n14nl9n" src="https://github.com/user-attachments/assets/7106a320-7f2f-4a94-adfd-4b2d7ded2396" />
+
 
 # UAS Praktikum Struktur Data - FastTrack Logistics
 
